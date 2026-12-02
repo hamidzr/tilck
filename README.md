@@ -282,7 +282,7 @@ Documentation and HOWTOs
 
 Project's main documentation can be found in the `docs/` directory. However,
 [Tilck's wiki](https://github.com/vvaltchev/tilck/wiki) can be used to
-navigate through those documention files with the addition of much extra content
+navigate through those documentation files with the addition of much extra content
 like screenshots. Here below, instead, there's a quick *starter* guide, focusing
 on the most common scenarios.
 
@@ -386,7 +386,7 @@ alt="Tilck's debug panel" width="50%" height="50%">
 Debugging Tilck with GDB while it's running inside a VM is very convenient, but
 in other cases (e.g. Tilck on real hardware) we don't have GDB support. In
 addition to that, even when the kernel is running inside a VM, there are some
-features that are just much more convient to expose directly from the kernel
+features that are just much more convenient to expose directly from the kernel
 itself rather than through GDB scripts. One way to expose kernel info to
 userspace is to use `sysfs`, but that's not necessarily the most convenient way
 for everything (still, Tilck does have [sysfs] implementation), especially when
@@ -439,7 +439,7 @@ FAQ
 ---------------------
 
 Here below, there is a list of *frequently* asked questions.
-This list is *not* supposed to be exaustive and it will change over time.
+This list is *not* supposed to be exhaustive and it will change over time.
 For the *full list* of questions on Tilck, check the [Q & A page] in the [Discussions] section instead.
 
 [Q & A page]: https://github.com/vvaltchev/tilck/discussions/categories/q-a

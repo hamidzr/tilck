@@ -379,7 +379,7 @@ there, press `h` for the help menu.
 Once there, press `ENTER` to start/stop the syscall tracing.
 
 This whole feature is particularly useful if the debug panel is run on a serial console:
-this way its possibile to see at the same time the traced program *and* its syscall trace.
+this way its possible to see at the same time the traced program *and* its syscall trace.
 To do that, run the `qemu` VM this way:
 
     ./build/run_qemu -serial pty
